@@ -115,7 +115,7 @@
       "plane": "OZ_A350-900_Star_Alliance_Left",
       "live": {
         "status": "Scheduled",
-        "gateFrom": null,
+        "gateFrom": "256",
         "gateTo": null,
         "termFrom": "2",
         "termTo": "1",
@@ -126,7 +126,7 @@
         "delayDep": 0,
         "delayArr": 0,
         "baggage": null,
-        "updated": "2026-12-04T07:00+09:00"
+        "updated": "2026-12-04T09:32+09:00"
       }
     },
     {
