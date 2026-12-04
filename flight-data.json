@@ -114,19 +114,19 @@
       "typeLogo": "A350",
       "plane": "OZ_A350-900_Star_Alliance_Left",
       "live": {
-        "status": "Landed / Taxiing",
+        "status": "Arrived",
         "gateFrom": "258",
         "gateTo": null,
         "termFrom": "2",
         "termTo": "1",
         "estDep": "16:40",
-        "estArr": "18:32",
+        "estArr": "18:25",
         "actDep": "16:52",
-        "actArr": null,
+        "actArr": "18:29",
         "delayDep": 12,
-        "delayArr": 2,
+        "delayArr": -1,
         "baggage": null,
-        "updated": "2026-12-04T18:30+09:00"
+        "updated": "2026-12-04T18:45+09:00"
       }
     },
     {
