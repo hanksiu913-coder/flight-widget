@@ -118,7 +118,7 @@
         "gateFrom": "258",
         "gateTo": null,
         "termFrom": "2",
-        "termTo": "1",
+        "termTo": null,
         "estDep": "16:40",
         "estArr": "18:30",
         "actDep": null,
@@ -126,7 +126,7 @@
         "delayDep": 0,
         "delayArr": 0,
         "baggage": null,
-        "updated": "2026-12-04T14:15+09:00"
+        "updated": "2026-12-04T17:00+09:00"
       }
     },
     {
