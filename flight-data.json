@@ -144,7 +144,22 @@
       "duration": "2h05",
       "quadPlane": "OZ_A350-900_Star_Alliance_Left",
       "typeLogo": "A350",
-      "plane": "OZ_A350-900_Star_Alliance_Left"
+      "plane": "OZ_A350-900_Star_Alliance_Left",
+      "live": {
+        "status": "Scheduled",
+        "gateFrom": null,
+        "gateTo": "258",
+        "termFrom": "1",
+        "termTo": "2",
+        "estDep": "10:30",
+        "estArr": "12:35",
+        "actDep": null,
+        "actArr": null,
+        "delayDep": 0,
+        "delayArr": 0,
+        "baggage": "12",
+        "updated": "2026-12-13T06:59+09:00"
+      }
     },
     {
       "no": "CX 417",
