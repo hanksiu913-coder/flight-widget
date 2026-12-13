@@ -146,7 +146,7 @@
       "typeLogo": "A350",
       "plane": "OZ_A350-900_Star_Alliance_Left",
       "live": {
-        "status": "En Route / On Time",
+        "status": "Landed / Taxiing",
         "gateFrom": "13",
         "gateTo": "265",
         "termFrom": "1",
@@ -158,7 +158,7 @@
         "delayDep": -1,
         "delayArr": -4,
         "baggage": "12",
-        "updated": "2026-12-13T12:13+09:00"
+        "updated": "2026-12-13T12:28+09:00"
       }
     },
     {
